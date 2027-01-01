@@ -1,0 +1,9 @@
+env
+.env
+.env.*
+writable/logs/*
+writable/cache/*
+!writable/cache/index.html
+writable/uploads/*
+!writable/uploads/index.html
+writable/session/*
